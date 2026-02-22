@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Vault - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="box">
+    <h2>🔐 Intelligent Password Vault</h2>
+    <p style="color: #666; margin-bottom: 30px;">Secure your passwords with encryption</p>
+    
+    <form onsubmit="event.preventDefault();">
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="password" id="password" placeholder="Master Password" required>
+        
+        <div style="display: flex; gap: 10px; margin-top: 20px;">
+            <button type="button" onclick="register()" style="flex: 1;">📝 Register</button>
+            <button type="button" onclick="login()" style="flex: 1;" class="secondary">🔑 Login</button>
+        </div>
+    </form>
+    
+    <p style="margin-top: 20px; color: #999; font-size: 12px;">
+        Your passwords are encrypted and stored securely
+    </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

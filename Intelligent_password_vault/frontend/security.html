@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<nav>
+    <h2>🛡️ Security Scan</h2>
+    <div>
+        <button onclick="window.location='dashboard.html'" class="secondary">← Back to Vault</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+</nav>
+
+<div class="container" style="grid-template-columns: 1fr;">
+    <div class="card">
+        <h3>🔍 Security Analysis</h3>
+        <p style="color: #666; margin-bottom: 20px;">
+            Analyze your passwords for security vulnerabilities, weak passwords, and data breaches.
+        </p>
+        
+        <input type="password" id="master" placeholder="Enter Master Password" required>
+        
+        <div style="display: flex; gap: 10px; margin-top: 20px;">
+            <button onclick="runSecurity()" style="flex: 1;">🛡️ Run Security Scan</button>
+            <button onclick="runBreach()" class="secondary" style="flex: 1;">🔍 Check for Breaches</button>
+        </div>
+        
+        <div id="securityResult" style="margin-top: 30px;"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
